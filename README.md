@@ -35,7 +35,6 @@
 </div>
 
 <br/>
-
 <div align="center">
   <img src="./assets/dividers/space-meteors.svg" width="100%" height="25" alt="──────"/>
 </div>
